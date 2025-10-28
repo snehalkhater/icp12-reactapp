@@ -1,0 +1,24 @@
+.home-container {
+  text-align: center;
+  padding: 40px;
+  background: linear-gradient(135deg, #fff4d2, #ffe6e6);
+  font-family: Arial, sans-serif;
+}
+
+.home-title {
+  color: #d63384;
+  margin-bottom: 10px;
+}
+
+.home-text {
+  font-size: 1.2rem;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.highlights {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}

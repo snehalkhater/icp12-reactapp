@@ -1,0 +1,21 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #fff4d2, #ffe6e6);
+}
+
+.contact-container {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.contact-container h1 {
+  color: #d63384;
+  margin-bottom: 20px;
+}
+
+.contact-container p {
+  font-size: 1.1rem;
+  color: #333;
+  line-height: 1.6;
+}

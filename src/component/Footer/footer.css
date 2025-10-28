@@ -1,0 +1,16 @@
+.footer {
+  background-color: #ffcc70;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  font-family: Arial, sans-serif;
+  position: fixed;
+  width: 100%;
+  bottom: 0;
+  left: 0;
+  font-size: 1rem;
+}
+p {
+  color: #d63384;
+  text-decoration: none;
+}
