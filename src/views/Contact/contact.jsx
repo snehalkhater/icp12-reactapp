@@ -14,7 +14,7 @@ function Contact() {
       <p>
          <strong>Contact Number:</strong> +91 98765 43210 <br />
          <strong>Email:</strong> diwalivibes@gmail.com <br />
-         <strong>Address:</strong> Diwali Vibes Market, Mumbai, India
+         <strong>Address:</strong> Diwali Vibes Market, Mumbai, India.
       </p>
     </div>
   );
